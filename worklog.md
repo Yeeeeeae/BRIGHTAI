@@ -87,7 +87,7 @@ Forbidden Items (NOT violated):
 - [x] لم أستخدم stock images (كل رسومات SVG مخصصة لـ BrightAI)
 
 Next Step:
-- اطلب موافقة المستخدم على commit + أمكن أعمل follow-up: Header.astro logo unification
+- اطلب موافق�� المستخدم على commit + أمكن أعمل follow-up: Header.astro logo unification
 
 ---
 Task ID: 2026-06-30-002
@@ -418,3 +418,21 @@ Suggested Follow-up:
 - (4) إطلاق "AI Governance Day" كمؤتمر سنوي (Q4 2026 أو Q1 2027)
 - (5) تعيين 2-3 عملاء pilot قبل نهاية Q3 2026
 - (6) v1.2 في Q4 2026 (تحديث ربع سنوي حسب DEC-MOAT-001)
+
+---
+Task ID: BAI-VOC-001
+Agent: v0 (SEO/GEO research)
+Mode: Senior
+Started: 2026-07-18T00:00:00+03:00
+
+Work Log:
+- قست `keyword.txt` فعلياً: سطر واحد ومدخل صالح واحد.
+- قست `sitemap.xml` فعلياً: 166 عنصر `<loc>`، و65 ملف Astro متتبع تحت `src/pages/**`.
+- شغّلت extractors: solution extractor فشل بسبب مسارات macOS مطلقة؛ blog extractor أعاد 0/22 مع 22 ملفاً قديماً مفقوداً؛ لم أختلق نتائج بديلة.
+- شغّلت `scripts/check-speakable-schema.mjs`: baseline = 0 Speakable pages، مقابل حد أدنى متوقع 30.
+- راجعت القوالب والبيانات والصفحات P0، وبحثت VOC تنظيمي وتقني وتجاري من SDAIA/NCA/SAMA/SFDA/CST ومجتمعات الممارسين.
+- أنشأت `strategy/voc/voc-report-2026.md`: قاموس 30 عبارة، قياس فجوات الصفحات، pain/goal/objection/trigger patterns، 30 PAA، 18 رسالة، 12 CTA، مقارنة LocalizedOut، و5 mini prompts.
+
+Stage Summary:
+- لم تُعدّل أي صفحة أو CSP أو redirect أو نص منشور.
+- المخرج الوحيد الجديد هو تقرير الاستراتيجية، مع توثيق صريح لقيود الأدوات والبيانات.
